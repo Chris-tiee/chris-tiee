@@ -13,7 +13,6 @@ I enjoy working at the intersection of **software, hardware, and intelligent sys
 - 🎓 Pursuing an **M.Sc. in Embedded Systems Engineering** at the University of Freiburg
 - 💼 Working as an **Application Engineer** at PULS GmbH in Freiburg, Germany
 - 🛠️ Developing Python tools for protocol communication, data visualization, testing, and workflow automation <!-- - ⚙️ Building embedded applications for STM32 and other microcontroller-based platforms -->
-- 🔌 Experienced with communication protocols including **CAN, CANopen, UART, HTTP, and MQTT**
 - 🤖 Interested in robotics, optimization and autonomous systems
 - 🌍 Comfortable working in collaborative and international environments
 - 📚 Fast learner who enjoys taking ownership and solving challenging technical problems
